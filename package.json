@@ -1,0 +1,22 @@
+{
+  "name": "@your-scope/my-tool",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "my-tool": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.0"
+  }
+}
+

@@ -1,0 +1,10 @@
+services:
+  dev:
+    image: my-tool
+    working_dir: /app
+
+  cli:
+    image: my-tool
+    working_dir: /app
+    command: node dist/cli.cjs
+
